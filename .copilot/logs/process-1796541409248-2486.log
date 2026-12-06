@@ -1,0 +1,38 @@
+2026-12-06T07:16:49.575Z [INFO] Session indexing debug: SESSION_INDEXING=false, repository=undefined, savedIndexingLevel=undefined
+2026-12-06T07:16:49.636Z [INFO] Workspace initialized: 2bf55d09-3d99-4385-9083-0c9156d7665a (checkpoints: 0)
+2026-12-06T07:16:49.641Z [INFO] Session indexing debug: showSessionSyncPrompt=false
+2026-12-06T07:16:49.641Z [INFO] Starting Copilot CLI: 1.0.27
+2026-12-06T07:16:49.641Z [INFO] Node.js version: v24.11.1
+2026-12-06T07:16:50.169Z [ERROR] Starting remote MCP client for github-mcp-server with url: https://api.individual.githubcopilot.com/mcp/readonly
+2026-12-06T07:16:50.169Z [ERROR] Creating MCP client for github-mcp-server...
+2026-12-06T07:16:50.170Z [ERROR] Connecting MCP client for github-mcp-server...
+2026-12-06T07:16:50.617Z [ERROR] MCP client for github-mcp-server connected, took 447ms
+2026-12-06T07:16:50.618Z [ERROR] MCP server github-mcp-server provided instructions: The GitHub MCP Server provides tools to interact with GitHub platform.
+
+Tool selection guidance:
+	1....
+2026-12-06T07:16:50.618Z [ERROR] Started MCP client for remote server github-mcp-server
+2026-12-06T07:16:50.618Z [ERROR] GitHub MCP server configured after authentication
+2026-12-06T07:16:50.738Z [WARNING] Model 'gpt-5.4-mini' from config file is not available. Falling back to default.
+2026-12-06T07:16:50.738Z [INFO] Using default model: gpt-4.1
+2026-12-06T07:16:51.678Z [INFO] Memory enablement check: disabled
+2026-12-06T07:16:51.678Z [INFO] Memory is not enabled; skipping memory tools.
+2026-12-06T07:16:51.701Z [INFO] Memory enablement check: disabled
+2026-12-06T07:16:51.701Z [INFO] Memory is not enabled; skipping memory tools.
+2026-12-06T07:16:52.050Z [INFO] Memory enablement check: disabled
+2026-12-06T07:16:52.050Z [INFO] Memory is not enabled; skipping memory tools.
+2026-12-06T07:16:52.051Z [INFO]  
+2026-12-06T07:16:52.052Z [INFO] --- Start of group: configured settings: ---
+2026-12-06T07:16:52.052Z [INFO] --- End of group ---
+2026-12-06T07:16:52.396Z [ERROR] Request to Memory API at https://api.individual.githubcopilot.com/agents/swe/internal/memory/v0/norwinxg/kk-claw-26043002/prompt failed with status 404 (request ID: 1808:38C9FB:5133B46:599616A:6B150BE3), body: Resource not found
+
+2026-12-06T07:16:52.396Z [ERROR] Failed to fetch memory prompt: HTTP 404: Resource not found
+ (url=https://api.individual.githubcopilot.com/agents/swe/internal/memory/v0/norwinxg/kk-claw-26043002/prompt, integrationId=copilot-developer-cli)
+2026-12-06T07:16:52.403Z [INFO] --- Start of group: Completion request configuration:  ---
+2026-12-06T07:16:52.405Z [INFO] --- End of group ---
+2026-12-06T07:16:53.251Z [INFO] CompactionProcessor: Utilization 33.1% (21215/64000 tokens) below threshold 80%
+2026-12-06T07:16:53.347Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-12-06T07:16:55.482Z [INFO] --- End of group ---
+2026-12-06T07:16:55.547Z [INFO] CompactionProcessor: Utilization 33.6% (21478/64000 tokens) below threshold 80%
+2026-12-06T07:16:55.643Z [INFO] --- Start of group: Sending request to the AI model ---
+2026-12-06T07:16:56.684Z [INFO] --- End of group ---
